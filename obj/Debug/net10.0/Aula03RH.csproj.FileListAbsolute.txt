@@ -1,0 +1,14 @@
+D:\Vitor\2DS\Aula03RH\bin\Debug\net10.0\Aula03RH.exe
+D:\Vitor\2DS\Aula03RH\bin\Debug\net10.0\Aula03RH.deps.json
+D:\Vitor\2DS\Aula03RH\bin\Debug\net10.0\Aula03RH.runtimeconfig.json
+D:\Vitor\2DS\Aula03RH\bin\Debug\net10.0\Aula03RH.dll
+D:\Vitor\2DS\Aula03RH\bin\Debug\net10.0\Aula03RH.pdb
+D:\Vitor\2DS\Aula03RH\obj\Debug\net10.0\Aula03RH.GeneratedMSBuildEditorConfig.editorconfig
+D:\Vitor\2DS\Aula03RH\obj\Debug\net10.0\Aula03RH.AssemblyInfoInputs.cache
+D:\Vitor\2DS\Aula03RH\obj\Debug\net10.0\Aula03RH.AssemblyInfo.cs
+D:\Vitor\2DS\Aula03RH\obj\Debug\net10.0\Aula03RH.csproj.CoreCompileInputs.cache
+D:\Vitor\2DS\Aula03RH\obj\Debug\net10.0\Aula03RH.dll
+D:\Vitor\2DS\Aula03RH\obj\Debug\net10.0\refint\Aula03RH.dll
+D:\Vitor\2DS\Aula03RH\obj\Debug\net10.0\Aula03RH.pdb
+D:\Vitor\2DS\Aula03RH\obj\Debug\net10.0\Aula03RH.genruntimeconfig.cache
+D:\Vitor\2DS\Aula03RH\obj\Debug\net10.0\ref\Aula03RH.dll
